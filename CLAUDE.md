@@ -11,7 +11,7 @@ uploaded web image per custom field instance — the value lives in core's
 file area `customfield_picture/file/<dataid>` of the instance's context. It is a
 **fork of Paul Holden's `customfield_picture`** (Moodle HQ), adopted by the fleet
 on 2026-09-05 to hold up to four institutional badges per course for
-`theme_boost_union_fundaseg`'s enrolment hotsite (four course fields
+an institutional theme's enrolment hotsite (four course fields
 `brasao_1`..`brasao_4`, provisioned by the theme). It owns no tables and no
 capabilities, and implements core's `customfield_provider` privacy interface.
 Supports Moodle **4.5 through 5.2** (`$plugin->requires = 2024042200` — the
@@ -92,7 +92,7 @@ tests/                           PHPUnit: controllers, pluginfile gates, privacy
   files on both sides: annotate `customfield_picture/file` in its backup plugin
   class, record the old data ids, and in `after_restore_course()` map them onto
   the rows core recreated (those are restored for every editable field) before
-  `add_related_files()` - theme_boost_union_fundaseg does exactly that.
+  `add_related_files()` - the theme that provisions the badges does exactly that.
   `tests/backup_test.php` pins both behaviours.
 - **`pluginfile` refuses "Nobody" fields to everyone, admins included** —
   `course_handler::can_view()` returns false outright for that visibility

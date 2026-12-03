@@ -14,7 +14,7 @@ upload size, and the field appears as a file manager accepting one web image
 cards, the course listing, web service exports — the value renders as the image.
 
 This is the fleet's fork of Paul Holden's plugin. It holds the institutional
-badges of the enrolment hotsite delivered by `theme_boost_union_fundaseg`: four
+badges of the enrolment hotsite delivered by an institutional theme: four
 course fields of this type, provisioned by the theme, read by the hotsite page
 and served to visitors of a public course through the theme's own file route.
 Beyond the fleet scaffolding, the fork hardens what the upstream trusted to the
@@ -95,7 +95,7 @@ Troubleshooting
 - **The image URL answers 404, even for an administrator.** The file route
   applies the field's visibility rule exactly: "Nobody" refuses everyone. A
   plugin that needs to show such an image serves the file through its own route
-  (the enrolment hotsite of `theme_boost_union_fundaseg` does).
+  (the enrolment hotsite of the institutional theme does).
 - **"The file ... is not an image."** The uploaded file is not a web image GD
   (or, for SVG, the XML parser) accepts: a renamed document, a corrupt file, or
   an SVG without `viewBox`/`width`/`height`.
